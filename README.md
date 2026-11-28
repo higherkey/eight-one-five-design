@@ -46,7 +46,7 @@ Our identity is derived entirely from the scriptural perspective on the duality 
 
 ### Hosted apps
 - **Toothpaws** (`/toothpaws/`): served by the Cloudflare Pages Function in `functions/toothpaws/[[path]].js`, which fetches the app from GitHub Pages at the edge, trying `higherkey.github.io/toothpaws/` and then `higherkey.github.io/brush-buddies/` (the repository's old name), so it works before and after the rename. Merges to that repository go live here with no copy step. Old `/brush-buddies/` links on this domain redirect to `/toothpaws/`.
-- **Kipu** (`kipu-games.eight1fivedesign.com`): served by the Cloudflare Pages project that builds `higherkey/kipu` (production from `main`, previews from branches and PRs). `/kipu` and `/kipu/...` on this domain redirect there through `functions/kipu/[[path]].js`. Kipu loads from the site root, so it isn't proxied under a path.
+- **Kipu** (`kipu.eight1fivedesign.com`): served by the Cloudflare Pages project that builds `higherkey/kipu` (production from `main`, previews from branches and PRs). `/kipu` and `/kipu/...` on this domain redirect there through `functions/kipu/[[path]].js`. Kipu loads from the site root, so it isn't proxied under a path.
 
 ---
 
