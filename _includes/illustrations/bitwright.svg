@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-labelledby="bw-title" class="diagram">
+  <title id="bw-title">How a Bitwright website run works: Business URL or facts, then Verified facts, then Messaging brief, then Three design concepts, then Review and refine, then Staged preview</title>
+  <rect x="8" y="12" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="46" r="17" fill="#D97706"/>
+  <text x="44" y="52" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">1</text>
+  <text x="76" y="42" font-size="18" font-weight="500" fill="#0B0F19">Business URL or facts</text>
+  <text x="76" y="64" font-size="14" fill="#475268">Start from the current site or an interview</text>
+  <path d="M240 82 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="108" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="142" r="17" fill="#D97706"/>
+  <text x="44" y="148" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">2</text>
+  <text x="76" y="138" font-size="18" font-weight="500" fill="#0B0F19">Verified facts</text>
+  <text x="76" y="160" font-size="14" fill="#475268">Name, services, contact and reviews, checked</text>
+  <path d="M240 178 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="204" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="238" r="17" fill="#D97706"/>
+  <text x="44" y="244" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">3</text>
+  <text x="76" y="234" font-size="18" font-weight="500" fill="#0B0F19">Messaging brief</text>
+  <text x="76" y="256" font-size="14" fill="#475268">The customer problem and the one action that matters</text>
+  <path d="M240 274 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="300" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="334" r="17" fill="#D97706"/>
+  <text x="44" y="340" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">4</text>
+  <text x="76" y="330" font-size="18" font-weight="500" fill="#0B0F19">Three design concepts</text>
+  <text x="76" y="352" font-size="14" fill="#475268">Distinct directions, all passing design checks</text>
+  <path d="M240 370 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="396" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="430" r="17" fill="#D97706"/>
+  <text x="44" y="436" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">5</text>
+  <text x="76" y="426" font-size="18" font-weight="500" fill="#0B0F19">Review and refine</text>
+  <text x="76" y="448" font-size="14" fill="#475268">Pick a direction together and revise it</text>
+  <path d="M240 466 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="492" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#475268" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <circle cx="44" cy="526" r="17" fill="#F0EAE0"/>
+  <text x="44" y="532" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">6</text>
+  <text x="76" y="522" font-size="18" font-weight="500" fill="#0B0F19">Staged preview (planned)</text>
+  <text x="76" y="544" font-size="14" fill="#475268">Share a live preview before launch</text>
+</svg>

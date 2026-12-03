@@ -1,0 +1,15 @@
+{
+  "url": "https://eight1fivedesign.com",
+  "name": "eight1five design",
+  "legalName": "Eight One Five Design LLC",
+  "description": "eight1five design builds websites, web applications, workflow automation and targeted AI tools for small businesses, and makes its own software products.",
+  "email": "isaac@eight1fivedesign.com",
+  "linkedin": "https://www.linkedin.com/company/eight1fivedesign",
+  "ogImage": "/assets/og-default.png",
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "Work", "url": "/work.html" },
+    { "label": "Products", "url": "/products.html" },
+    { "label": "Contact", "url": "/contact.html" }
+  ]
+}

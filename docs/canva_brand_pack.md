@@ -24,9 +24,9 @@ You can choose to design a **Light (Warm Linen / Grounded Wisdom)** card, a **Da
 | | Border | `#1E293B` | Deep Navy-Slate Border |
 
 ### Typography
-Canva supports both of your Google Fonts. Set them up as your brand fonts:
-*   **Headings / Logo Text**: **Space Grotesk** (Bold, tracking set to slightly tight, e.g., `-0.02em`)
-*   **Subheadings & Body / Details**: **Inter** (Regular to Medium, clean readability)
+Set up **Barlow** as your only brand font family. It replaced Space Grotesk and Inter on 2026-12-03 (confirm it appears in Canva's font list):
+*   **Headings / Logo Text**: **Barlow** (Medium, tracking set to slightly tight, e.g., `-0.02em`)
+*   **Subheadings & Body / Details**: **Barlow** (Regular to Medium, clean readability)
 
 ## 2. Logo Assets (SVG & Canva Rebuild)
 
@@ -35,7 +35,7 @@ Canva supports direct SVG imports (drag-and-drop). You can save the SVG code blo
 ### Option A: Download / Upload SVGs
 Create two files in your workspace (or locally) and upload them to Canva:
 
-#### [NEW] [logo-light.svg](file:///c:/Programming/eight-one-five-design/brand_marks/logo-light.svg)
+#### [NEW] [logo-light.svg](../brand_marks/logo-light.svg)
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
   <!-- Solar Eclipse Logo (Light Theme) -->
@@ -46,7 +46,7 @@ Create two files in your workspace (or locally) and upload them to Canva:
 </svg>
 ```
 
-#### [NEW] [logo-dark.svg](file:///c:/Programming/eight-one-five-design/brand_marks/logo-dark.svg)
+#### [NEW] [logo-dark.svg](../brand_marks/logo-dark.svg)
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
   <!-- Solar Eclipse Logo (Dark Theme) -->
@@ -66,7 +66,7 @@ If you want to build the logo using Canva's shapes:
 
 ## 3. Canva AI Generation Prompts
 
-You can use these prompts inside Canva's **Magic Media** (Text-to-Image) or **Magic Design** to generate backgrounds, templates, or layouts that reflect your brand pillars: *Subtle Royalty* and *Essential Void*.
+You can use these prompts inside Canva's **Magic Media** (Text-to-Image) or **Magic Design** to generate backgrounds, templates, or layouts that reflect your brand pillars: *Subtle Nobility* and *Essential Void*.
 
 ### Background Aesthetic Generation (Magic Media - Image)
 If you want a subtle, textured background image instead of a flat color:
@@ -109,20 +109,20 @@ After using the AI tools for layout ideas, use these principles to complete the 
   - The foreground offset circle/moon filled with Warm Linen (`#FDFBF7`).
   - The moon outline ring stroked with Deep Navy-Black (`#0B0F19`).
   - The tiny center circle/core filled with Warm Amber (`#D97706`).
-- **Logo Text**: Add `eight1five design` in **Space Grotesk** (Bold, lowercase, size 8-9pt, colored with Deep Navy-Black `#0B0F19`) centered directly beneath the logo mark.
+- **Logo Text**: Add `eight1five design` in **Barlow** (Bold, lowercase, size 8-9pt, colored with Deep Navy-Black `#0B0F19`) centered directly beneath the logo mark.
 - **Divider**: Add a vertical 1px border line in the Border color Soft Limestone Grey (`#EFEBE4`) to separate the left brand panel from the right details panel.
 
 #### Right Panel (approx. 65% width) — Professional & Contact Info
-- **Name**: `Isaac Ahlfield` in **Space Grotesk** (Bold, size 11-12pt, colored with Deep Navy-Black `#0B0F19`).
+- **Name**: `Isaac Ahlfield` in **Barlow** (Bold, size 11-12pt, colored with Deep Navy-Black `#0B0F19`).
 - **Spacer**: A small, clean gap of negative space directly under the name.
-- **Details Grid / List** (in **Inter** Regular, size 6-7pt, colored with Muted Navy-Grey `#4E5A70`):
+- **Details Grid / List** (in **Barlow** Regular, size 6-7pt, colored with Muted Navy-Grey `#4E5A70`):
   - Email: `isaac@eight1fivedesign.com`
   - Location: `Broken Arrow, OK`
   - Website: `eight1fivedesign.com`
-- **Services Block**: Place the standalone line `web systems • workflow automation • targeted AI integration` in **Inter** (Medium, size 6.5-7pt, colored with Warm Amber `#D97706`) separated from the contact list by a small gap.
+- **Services Block**: Place the standalone line `web systems • workflow automation • targeted AI integration` in **Barlow** (Medium, size 6.5-7pt, colored with Warm Amber `#D97706`) separated from the contact list by a small gap.
 
 #### Footer (Subtle Branding)
-- **Tagline**: Place the studio tagline `"Built to Last. Designed for Joy."` (or one of your working taglines) in tiny **Inter** (Italic, size 5-6pt, colored with Muted Navy-Grey `#4E5A70`) along the bottom right margin, aligning perfectly with the contact details grid.
+- **Tagline**: Place the studio tagline `"Built to Last. Designed for Joy."` (or one of your working taglines) in tiny **Barlow** (Italic, size 5-6pt, colored with Muted Navy-Grey `#4E5A70`) along the bottom right margin, aligning perfectly with the contact details grid.
 - **Margins**: Keep at least 0.25 inches (18pt) of clear space on all outer edges to respect the *Essential Void* and guarantee safe printing bleed boundaries (the background should remain fully Warm Linen `#FDFBF7` in these margins).
 
 ## 6. Canva AI Generator Prompt

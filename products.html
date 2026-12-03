@@ -1,0 +1,25 @@
+---
+layout: layouts/horizon.njk
+title: Products
+description: Platforms, tools and games made by eight1five design, including Board Game Hub, Kipu, Toothpaws, Bitwright and Editioner.
+permalink: /products.html
+activeTab: products
+templateEngineOverride: njk
+---
+<section class="hor-hero">
+  <div class="hor-hero__content">
+    <p class="hor-eyebrow">eight1five design &middot; Products</p>
+    <h1 class="hor-hero__title hor-hero__title--page">Made in the studio, <span class="accent">for work and for play.</span></h1>
+    <p class="hor-lead">Our own platforms, tools and games. Some are live for anyone to use; others are private tools we build our client work with.</p>
+  </div>
+</section>
+
+<section class="hor-section hor-section--alt" aria-label="Studio products">
+  <div class="hor-section__inner">
+    <div class="projects">
+      {%- for p in products %}
+      {% include "partials/project.njk" %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>

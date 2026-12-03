@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eight1five.design/sitemap.xml
+Sitemap: https://eight1fivedesign.com/sitemap.xml

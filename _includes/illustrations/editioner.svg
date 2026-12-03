@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 504" width="480" height="504" role="img" aria-labelledby="ed-title" class="diagram">
+  <title id="ed-title">How an Editioner run works: Read the project, then Quote the approach, then Owner approves, then Generate and screen, then Export</title>
+  <rect x="8" y="12" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="46" r="17" fill="#D97706"/>
+  <text x="44" y="52" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">1</text>
+  <text x="76" y="42" font-size="18" font-weight="500" fill="#0B0F19">Read the project</text>
+  <text x="76" y="64" font-size="14" fill="#475268">Excerpts from a local project you choose</text>
+  <path d="M240 82 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="108" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="142" r="17" fill="#D97706"/>
+  <text x="44" y="148" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">2</text>
+  <text x="76" y="138" font-size="18" font-weight="500" fill="#0B0F19">Quote the approach</text>
+  <text x="76" y="160" font-size="14" fill="#475268">Goal, rules, strategy and cost in USD</text>
+  <path d="M240 178 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="204" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="238" r="17" fill="#D97706"/>
+  <text x="44" y="244" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">3</text>
+  <text x="76" y="234" font-size="18" font-weight="500" fill="#0B0F19">Owner approves</text>
+  <text x="76" y="256" font-size="14" fill="#475268">Nothing is generated before the budget is approved</text>
+  <path d="M240 274 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="300" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="334" r="17" fill="#D97706"/>
+  <text x="44" y="340" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">4</text>
+  <text x="76" y="330" font-size="18" font-weight="500" fill="#0B0F19">Generate and screen</text>
+  <text x="76" y="352" font-size="14" fill="#475268">Every item passes moderation: pass, review or block</text>
+  <path d="M240 370 v20 m-6 -7 l6 7 l6 -7" fill="none" stroke="#8E3100" stroke-width="2"/>
+  <rect x="8" y="396" width="464" height="68" rx="10" fill="#FDFBF7" stroke="#0B0F19" stroke-width="1.5"/>
+  <circle cx="44" cy="430" r="17" fill="#D97706"/>
+  <text x="44" y="436" text-anchor="middle" font-size="16" font-weight="500" fill="#0B0F19">5</text>
+  <text x="76" y="426" font-size="18" font-weight="500" fill="#0B0F19">Export</text>
+  <text x="76" y="448" font-size="14" fill="#475268">Only the items you select</text>
+</svg>

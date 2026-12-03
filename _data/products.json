@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Bitwright",
+    "kind": "Website platform · in development",
+    "tagline": "From a business URL to three reviewed website directions",
+    "description": "Bitwright reads a small business's current site and verified facts, then builds three distinct design concepts for review. Its design checks (contrast, typography, accessibility and markup rules) run on every page, including this website.",
+    "tags": ["Verified business facts", "Three design concepts", "Automated design checks", "Static, fast output"],
+    "diagram": "bitwright",
+    "diagramCaption": "How a Bitwright website run works. Staged previews are planned for version 1.0.",
+    "gallery": ["bitwright-concept-1", "bitwright-concept-2", "bitwright-concept-3"],
+    "galleryCaption": "Three concepts generated for a fictional test business.",
+    "status": "Private · in development"
+  },
+  {
+    "name": "Board Game Hub",
+    "kind": "Multiplayer platform",
+    "tagline": "Game night, together, from any distance",
+    "description": "Host a room on a TV or laptop and join from a phone, with no downloads. Rooms stay in sync in real time, so players across town feel like they share one table.",
+    "tags": ["Real-time rooms", "Phone as controller", "No installs", "Shared-screen play"],
+    "image": "board-game-hub",
+    "alt": "Board Game Hub home page: Game night, together, with buttons to create or join a room",
+    "url": "https://board-game-hub-alpha.vercel.app/",
+    "linkLabel": "Play Board Game Hub"
+  },
+  {
+    "name": "Kipu",
+    "kind": "Children's games",
+    "tagline": "Tactile, sensory mini-games for ages 2 to 10",
+    "description": "A mobile-first collection of touch games inspired by the Andean khipu, the knotted-string records of the Inca. Built so every touch gets an immediate sound and motion response.",
+    "tags": ["Child-first design", "Touch and sound", "Installable web app", "No distractions"],
+    "image": "kipu",
+    "alt": "Kipu home screen with colorful game tiles",
+    "url": "https://kipu.eight1fivedesign.com/",
+    "linkLabel": "Play Kipu"
+  },
+  {
+    "name": "Toothpaws",
+    "kind": "Kids' toothbrushing timer",
+    "tagline": "Two-minute brushing trails with an animal friend",
+    "description": "A toothbrushing timer that turns each brush into a short adventure, with 75 animal buddies to meet, stickers to collect, and customizable brushing stages. Progress stays on the device.",
+    "tags": ["75 animal buddies", "Adventure mode", "Custom stages", "Saves on the device"],
+    "image": "toothpaws",
+    "phone": true,
+    "alt": "Toothpaws on a phone: today's visitor, a brushing trail and a two-minute timer",
+    "url": "/toothpaws/",
+    "linkLabel": "Open Toothpaws"
+  },
+  {
+    "name": "ChooseWho",
+    "kind": "Party tool",
+    "tagline": "Pick the first player in a second",
+    "description": "Everyone puts a finger on the screen and ChooseWho picks a player, an order or teams, with sound and haptic feedback. Made to end the 'who goes first' debate.",
+    "tags": ["Multi-touch", "Sound and haptics", "Order and teams", "Instant"],
+    "image": "choosewho",
+    "phone": true,
+    "alt": "ChooseWho on a phone, waiting for players to touch the screen",
+    "url": "https://higherkey.github.io/choosewho/",
+    "linkLabel": "Open ChooseWho"
+  },
+  {
+    "name": "Editioner",
+    "kind": "Content tool · private",
+    "tagline": "Plan, generate and screen text content for games and apps",
+    "description": "A command-line tool that reads a project, proposes an approach and a cost before anything is generated, and screens every item before export. Its moderation module also checks existing content and player submissions on its own.",
+    "tags": ["Cost quoted up front", "Owner approves the plan", "Screened before export", "Standalone moderation"],
+    "diagram": "editioner",
+    "diagramCaption": "How an Editioner run works.",
+    "status": "Private · used in studio projects"
+  },
+  {
+    "name": "Project Logos",
+    "kind": "Tabletop RPG engine · in development",
+    "tagline": "A co-game-master that follows the rules",
+    "description": "A virtual tabletop engine that reads what a player wants to do in plain language, then settles it with a predictable rules engine and records the result in a shared game state.",
+    "tags": ["Plain-language actions", "Predictable rules engine", "Shared game state"],
+    "diagram": "logos",
+    "diagramCaption": "How Logos settles a player action.",
+    "status": "Private · in active development"
+  }
+]

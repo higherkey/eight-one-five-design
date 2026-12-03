@@ -1,2 +1,9 @@
 node_modules/
 _site/
+
+# Private Bitwright content: never commit to this public repository
+tools/bitwright/vendor/
+*.tgz
+plans/
+docs/branch-notes/
+.mcp.json

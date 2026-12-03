@@ -7,18 +7,39 @@ export default function eleventy (eleventyConfig) {
     port: 8815
   });
 
+  // Developer tooling, internal plans and their READMEs are not site pages
+  eleventyConfig.ignores.add("tools/**");
+  eleventyConfig.ignores.add("plans/**");
+  eleventyConfig.ignores.add("docs/branch-notes/**");
+  // Internal notes and the repository README are not site pages (plan D8)
+  eleventyConfig.ignores.add("docs/traces/**");
+  eleventyConfig.ignores.add("README.md");
+
   // Pass through copy for static assets
-  eleventyConfig.addPassthroughCopy("app.js");
+  eleventyConfig.addPassthroughCopy("css");
+  eleventyConfig.addPassthroughCopy("fonts");
+  eleventyConfig.addPassthroughCopy("assets");
+  eleventyConfig.addPassthroughCopy("_redirects");
+  eleventyConfig.addPassthroughCopy("llms.txt");
   eleventyConfig.addPassthroughCopy("brand_marks");
   eleventyConfig.addPassthroughCopy("brand_configurations_40.svg");
-  eleventyConfig.addPassthroughCopy("docs");
+  eleventyConfig.addPassthroughCopy("docs", { filter: ["**", "!branch-notes/**", "!traces/**"] });
   eleventyConfig.addPassthroughCopy("robots.txt");
   eleventyConfig.addPassthroughCopy("sitemap.xml");
   eleventyConfig.addPassthroughCopy("tectonic-siege");
+  eleventyConfig.addPassthroughCopy("tectonic-siege.html");
   eleventyConfig.addPassthroughCopy("slow-burn-frontier");
   eleventyConfig.addPassthroughCopy("frontier");
   eleventyConfig.addPassthroughCopy("frontier.html");
   eleventyConfig.addPassthroughCopy("slow-burn-frontier.html");
+  eleventyConfig.addPassthroughCopy("resonance");
+  eleventyConfig.addPassthroughCopy("resonance.html");
+  eleventyConfig.addPassthroughCopy("aether-dreadnought");
+  eleventyConfig.addPassthroughCopy("aether-dreadnought.html");
+  eleventyConfig.addPassthroughCopy("seeded-courier");
+  eleventyConfig.addPassthroughCopy("seeded-courier.html");
+  eleventyConfig.addPassthroughCopy("nested-terminals");
+  eleventyConfig.addPassthroughCopy("nested-terminals.html");
 
   return {
     dir: {

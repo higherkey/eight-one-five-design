@@ -1,0 +1,22 @@
+# eight1five design
+
+> eight1five design (Eight One Five Design LLC) builds websites, web applications, workflow automation and targeted AI tools for small businesses, and makes its own software products and games.
+
+## Pages
+
+- [Home](https://eight1fivedesign.com/): services and how we work
+- [Client work](https://eight1fivedesign.com/work.html): websites and web systems built for small businesses (Exagrow, Amy's Bakes)
+- [Products](https://eight1fivedesign.com/products.html): studio products (Bitwright, Board Game Hub, Kipu, Toothpaws, ChooseWho, Editioner, Project Logos)
+- [Contact](https://eight1fivedesign.com/contact.html): email isaac@eight1fivedesign.com or the contact form
+
+## Live products
+
+- [Board Game Hub](https://board-game-hub-alpha.vercel.app/): multiplayer board games on a shared screen with phones as controllers
+- [Kipu](https://kipu.eight1fivedesign.com/): tactile mini-games for children ages 2 to 10
+- [Toothpaws](https://eight1fivedesign.com/toothpaws/): a toothbrushing timer for kids
+- [ChooseWho](https://higherkey.github.io/choosewho/): picks the first player for a board game
+
+## Optional
+
+- [Privacy](https://eight1fivedesign.com/privacy.html)
+- [Terms](https://eight1fivedesign.com/terms.html)
