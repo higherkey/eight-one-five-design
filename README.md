@@ -34,27 +34,26 @@ Our identity is derived entirely from the scriptural perspective on the duality 
 5. **Essential Void**: Logical essentialism, margins, and psychological breathing room.
 
 ### Grounded Wisdom Design System
-- **Headings**: Bitwright Web Core `artisan` display stack (Bahnschrift / DIN Alternate), with an optional Barlow SemiBold subset. Geometric and slightly brutalist.
-- **Body & Interfaces**: the system UI stack (Segoe UI / San Francisco). No font download.
-- **Print and Canva**: Barlow. See `docs/brand_guide.md`.
+- **Typography**: Barlow everywhere. Medium (500) headings, Regular (400) body, self-hosted from `fonts/` (latin 400 and 500 WOFF2). See `docs/brand_guide.md`.
 - **Layout Spacing**: Golden Ratio Scaling Base (`1.618`):
     - `--space-gutter`: `1.618rem`
     - `--space-section`: `2.618rem`
     - `--radius`: `0.809rem`
-- **Color Mappings**: Warm Linen Structural (Light Theme) and slate Obsidian Authoritative (Dark Theme), as hex values in [style.css](style.css): `#FDFBF7` / `#0B0F19` base, `#D97706` shared amber accent.
+- **Color Mappings**: Warm Linen Structural (Light Theme) and slate Obsidian Authoritative (Dark Theme), as tokens in [css/site.css](css/site.css): `#FDFBF7` / `#0B0F19` base, `#D97706` amber accent (decorative only; text and buttons use contrast-checked darker shades).
 - **Full brand rules**: [docs/brand_guide.md](docs/brand_guide.md) and [docs/canva_brand_pack.md](docs/canva_brand_pack.md).
 
 ### Codebase Architecture
-- **[index.html](index.html)**: Home page, built on the Horizon layout. Other live pages: [portfolio.html](portfolio.html), [contact.html](contact.html), [privacy.html](privacy.html), and [terms.html](terms.html).
-- **[_includes/layouts/horizon.njk](_includes/layouts/horizon.njk)**: Layout for every live page. Holds the header navigation with active-page highlighting, the Horizon styles, and the contact-form styles.
-- **[_includes/layouts/base.njk](_includes/layouts/base.njk)**: Legacy layout. No page uses it now.
-- **[about.html](about.html)**: Redirects to the portfolio page.
-- **[style.css](style.css)**: Grounded Wisdom colour tokens, golden-ratio spacing and radius, and the Tailwind source. Loaded only by [play.html](play.html) and the legacy layout.
-- **[app.js](app.js)**: Legacy tab navigation, case-study data, and theme toggle. Loaded only by the legacy layout, so live pages do not run it.
+- **[index.html](index.html)**: Home page. Other live pages: [work.html](work.html) (client websites), [products.html](products.html) (the studio's own products), [contact.html](contact.html), [privacy.html](privacy.html), and [terms.html](terms.html).
+- **[_data/](_data)**: `site.json` (name, URL, navigation), `work.json` (client projects) and `products.json` (products). Edit these to change portfolio entries.
+- **[_includes/layouts/horizon.njk](_includes/layouts/horizon.njk)**: Layout for every live page: meta and social tags, JSON-LD, header navigation with active-page highlighting, footer.
+- **[_includes/partials/project.njk](_includes/partials/project.njk)**: One portfolio entry (screenshot, phone shot or diagram). Diagrams for private products live in [_includes/illustrations/](_includes/illustrations).
+- **[css/site.css](css/site.css)**: All site styles and design tokens. No inline styles.
+- **[portfolio.html](portfolio.html)**, **[about.html](about.html)**: Redirect to the Work page (also 301s in [_redirects](_redirects)).
+- **[style.css](style.css)**: Tailwind source, loaded only by [play.html](play.html).
+- **[tools/capture-portfolio.mjs](tools/capture-portfolio.mjs)**: Regenerates the WebP screenshots in `assets/portfolio/` with headless Edge and sharp.
 - **[play.html](play.html)**: Game index page. It is not linked from the site navigation.
 - **[eleventy.config.js](eleventy.config.js)**: Eleventy setup: flat `.html` output and the passthrough copy list for the games and brand folders.
-- **[tailwind.config.js](tailwind.config.js)**: Tailwind content paths and font variables.
-- **[netlify.toml](netlify.toml)**: Build command (`npm run build`) and publish folder (`_site`).
+- **[tailwind.config.js](tailwind.config.js)**: Tailwind content paths (play.html only) and font variables.
 - **[functions/](functions)**: Cloudflare Pages Functions for the hosted apps below.
 - **[docs/](docs)**: Brand guide, Canva brand pack, web design notes, and feature traces.
 - **[brand_marks/](brand_marks)**: Logo SVGs.

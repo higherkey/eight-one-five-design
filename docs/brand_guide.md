@@ -79,12 +79,12 @@ Border	#1E293B	Deep Navy-Slate Border
 
 ### Typography
 
-We pair a geometric, slightly brutalist DIN-style sans with the reader's own system UI font. Space Grotesk and Inter were retired on 2026-12-03 because Bitwright Web Core bans them as overused defaults (`NO_BANNED_FONTS`).
+One family everywhere: **Barlow** (OFL), a DIN-inspired grotesque that is slightly industrial but readable. Chosen in a font direction session on 2026-12-03 over the Web Core artisan, heritage and wide-grotesque stacks. Space Grotesk and Inter were retired the same day because Bitwright Web Core bans them as overused defaults (`NO_BANNED_FONTS`).
 
-*   **Web headings & brand marks**: Bitwright Web Core `artisan` stack, `"Bahnschrift", "DIN Alternate", "Franklin Gothic Medium", "Nimbus Sans", sans-serif`. Optional progressive enhancement: one Latin subset of **Barlow SemiBold** (OFL), under 18 KB WOFF2, `font-display: optional`.
-*   **Web body & interface text**: system UI stack, `"Segoe UI", -apple-system, BlinkMacSystemFont, "Nimbus Sans", sans-serif`. No download.
-*   **Print, Canva and image assets**: **Barlow** (SemiBold or Bold for headings and logo text, Regular or Medium for body), since the system stacks above are not available in design tools.
-*   Generate the exact CSS, metric overrides and fluid scale with `bitwright-webcore typography --archetype artisan`.
+*   **Headings & brand marks**: Barlow Medium (500), tracking `-0.01em`. Chosen on 2026-12-03 as a step between the "balanced" (600) and "quiet" (400) heading options; confirm after living with it.
+*   **Body & interface text**: Barlow Regular (400). Use Medium (500) only for small UI labels if needed.
+*   **Web delivery**: self-host Latin-subset WOFF2 files for 400 and 500 (no Google Fonts CDN; about 22 KB each, above Web Core's 18 KB single-file budget, accepted as a recorded exception), with a metric-adjusted system fallback so the swap causes no layout shift.
+*   **Print, Canva and image assets**: the same weights.
 
 ---
 

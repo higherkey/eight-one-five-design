@@ -1,16 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./about.html",
-    "./contact.html",
-    "./portfolio.html",
-    "./play.html",
-    "./privacy.html",
-    "./terms.html",
-    "./_includes/**/*.njk",
-    "./docs/**/*.md"
-  ],
+  content: ["./play.html"],
   theme: {
     extend: {
       fontFamily: {

@@ -4,17 +4,14 @@ title: Contact — Connect & Collaborate
 activeTab: contact
 permalink: /contact.html
 ---
-<main>
-  <div class="hor-page">
-
-    <!-- Asymmetric Hero Banner -->
+<!-- Asymmetric Hero Banner -->
     <section class="hor-hero">
       <div class="hor-hero__content">
         <p class="hor-eyebrow">eight1five design &middot; Contact</p>
-        <h1 class="hor-hero__title" style="font-size: clamp(2.5rem, 6.5vw, 5.5rem);">
-          Connect &amp; <span class="italic">Collaborate.</span>
+        <h1 class="hor-hero__title hor-hero__title--page">
+          Connect &amp; <span class="accent">Collaborate.</span>
         </h1>
-        <p class="hor-text" style="font-size:1.1rem; color:var(--slate); max-width:55ch; margin-top:1.5rem;">
+        <p class="hor-lead">
           Interested in building high-performance web products, automating brittle administrative workflows, or integrating targeted AI tools into your business? Let's connect.
         </p>
       </div>
@@ -22,7 +19,7 @@ permalink: /contact.html
 
     <!-- Staggered Contact Form & Details Section -->
     <section class="hor-section hor-section--alt">
-      <div class="hor-float-num">01</div>
+      <div class="hor-float-num" aria-hidden="true">01</div>
       <div class="hor-section__inner">
         <p class="hor-tag">Get In Touch</p>
 
@@ -30,27 +27,27 @@ permalink: /contact.html
           
           <!-- Contact Info Column -->
           <div class="hor-contact-card">
-            <h3 class="hor-head" style="font-size:1.4rem; margin-bottom:0.75rem;">Direct Channels</h3>
-            <p class="hor-text" style="font-size:0.85rem; margin-bottom:2rem;">
+            <h3 class="hor-head">Direct Channels</h3>
+            <p class="hor-text">
               Whether you have an automation roadblock, a legacy system to convert into REST APIs, or need senior web architecture, we'd love to discuss.
             </p>
 
-            <div style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div class="contact-channels">
               <div>
                 <span class="hor-form-label">EMAIL DIRECT</span>
-                <a href="mailto:isaac@eight1fivedesign.com" style="font-size:0.88rem; font-weight:600; color:var(--dusk); text-decoration:none;">isaac@eight1fivedesign.com</a>
+                <a href="mailto:isaac@eight1fivedesign.com">isaac@eight1fivedesign.com</a>
               </div>
-              <div style="height:1px; background:var(--mist);"></div>
+              <hr class="rule">
               <div>
                 <span class="hor-form-label">LINKEDIN</span>
-                <a href="https://www.linkedin.com/company/eight1fivedesign" target="_blank" rel="noopener noreferrer" style="font-size:0.88rem; font-weight:600; color:var(--dusk); text-decoration:none;">linkedin.com/company/eight1fivedesign</a>
+                <a href="https://www.linkedin.com/company/eight1fivedesign" target="_blank" rel="noopener noreferrer">linkedin.com/company/eight1fivedesign</a>
               </div>
             </div>
           </div>
 
           <!-- Contact Form Panel -->
           <div class="hor-contact-card--alt">
-            <h3 class="hor-head" style="font-size:1.4rem; margin-bottom:1.5rem;">Dispatch a Message</h3>
+            <h3 class="hor-head">Dispatch a Message</h3>
             
             <form id="contact-form" action="https://formsubmit.co/isaac@eight1fivedesign.com" method="POST" class="hor-form">
               <input type="hidden" name="_subject" value="New Contact Inquiry — eight1five design">
@@ -76,27 +73,10 @@ permalink: /contact.html
                 <textarea id="contact-message" name="message" rows="5" class="hor-form-textarea" placeholder="Describe your operational goals, friction points, or project scope..." required></textarea>
               </div>
 
-              <button type="submit" class="hor-form-submit">Dispatch Message &rarr;</button>
+              <button type="submit" class="btn">Dispatch Message &rarr;</button>
             </form>
           </div>
 
         </div>
       </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="hor-footer">
-      <p>Eight One Five Design LLC (e1F) | "So I recommend having fun... along with all the hard work God gives you under the sun." &mdash; Ecclesiastes 8:15</p>
-      <div style="display:flex; align-items:center; gap:1.75rem;">
-        <a href="https://www.linkedin.com/company/eight1fivedesign" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Company Page" style="display:flex; align-items:center; gap:0.4rem; color:rgba(253,251,247,0.85);">
-          <img src="/brand_marks/linkedin.svg" alt="LinkedIn logo mark" style="width:1.15rem; height:1.15rem; filter:invert(95%) sepia(10%) saturate(100%) hue-rotate(350deg); display:block;">
-          <span>LinkedIn</span>
-        </a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
-        <a href="/">Home</a>
-      </div>
-    </footer>
-
-  </div>
-</main>

@@ -1,0 +1,40 @@
+{#- One portfolio entry. Expects `p` from _data/work.json or _data/products.json. -#}
+<article class="project" aria-labelledby="{{ p.name | slugify }}">
+  {%- if p.diagram %}
+  <figure class="project__media project__media--diagram">
+    {% include "illustrations/" + p.diagram + ".svg" %}
+    <figcaption>{{ p.diagramCaption }}</figcaption>
+  </figure>
+  {%- elif p.phone %}
+  <figure class="project__media project__media--phone">
+    <img src="/assets/portfolio/{{ p.image }}-mobile.webp" alt="{{ p.alt }}" width="390" height="844" loading="lazy" decoding="async">
+  </figure>
+  {%- else %}
+  <figure class="project__media">
+    <img src="/assets/portfolio/{{ p.image }}-1280.webp" srcset="/assets/portfolio/{{ p.image }}-640.webp 640w, /assets/portfolio/{{ p.image }}-1280.webp 1280w" sizes="(min-width: 900px) 55vw, 100vw" alt="{{ p.alt }}" width="1280" height="800" loading="lazy" decoding="async">
+  </figure>
+  {%- endif %}
+  <div>
+    <p class="project__kind">{{ p.kind }}</p>
+    <h2 class="project__name" id="{{ p.name | slugify }}">{{ p.name }}</h2>
+    <p class="project__tagline">{{ p.tagline }}</p>
+    <p class="hor-text">{{ p.description }}</p>
+    <ul class="project__tags" aria-label="Highlights">
+      {%- for t in p.tags %}<li>{{ t }}</li>{% endfor %}
+    </ul>
+    {%- if p.gallery %}
+    <figure>
+      <div class="gallery">
+        {%- for g in p.gallery %}
+        <img src="/assets/portfolio/{{ g }}-640.webp" alt="Concept {{ loop.index }}" width="640" height="400" loading="lazy" decoding="async">
+        {%- endfor %}
+      </div>
+      <figcaption class="project__status">{{ p.galleryCaption }}</figcaption>
+    </figure>
+    {%- endif %}
+    {%- if p.url %}
+    <a class="project__link" href="{{ p.url }}"{% if p.url.startsWith("http") %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ p.linkLabel }} &rarr;</a>
+    {%- endif %}
+    {%- if p.status %}<p class="project__status">{{ p.status }}</p>{% endif %}
+  </div>
+</article>

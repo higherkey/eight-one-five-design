@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Exagrow",
+    "kind": "Client project · consulting",
+    "tagline": "From a mismatched WordPress site to a fast, focused web presence",
+    "description": "We replaced a generic WordPress site with a modern, fast website for an AI consulting and business operations firm. The layout and typography are built to hold attention and lead readers to a consultation.",
+    "tags": ["WordPress migration", "Editorial layout", "Edge hosting", "Consultation-focused"],
+    "image": "exagrow",
+    "alt": "Exagrow website home page",
+    "url": "https://exagrow.com/",
+    "linkLabel": "Visit exagrow.com"
+  },
+  {
+    "name": "Amy's Bakes",
+    "kind": "Client project · home bakery",
+    "tagline": "A storefront and ordering site for an artisan home bakery",
+    "description": "A fast static storefront with batch reservations, local pre-ordering and optimized product photography, so customers can see what is baking and reserve it.",
+    "tags": ["Batch reservations", "Local pre-ordering", "Optimized images", "Static storefront"],
+    "image": "amys-bakes",
+    "alt": "Amy's Bakes website home page",
+    "url": "https://higherkey.github.io/amys-bakes/",
+    "linkLabel": "Visit Amy's Bakes"
+  }
+]

@@ -25,7 +25,7 @@ You can choose to design a **Light (Warm Linen / Grounded Wisdom)** card, a **Da
 
 ### Typography
 Set up **Barlow** as your only brand font family. It replaced Space Grotesk and Inter on 2026-12-03 (confirm it appears in Canva's font list):
-*   **Headings / Logo Text**: **Barlow** (SemiBold or Bold, tracking set to slightly tight, e.g., `-0.02em`)
+*   **Headings / Logo Text**: **Barlow** (Medium, tracking set to slightly tight, e.g., `-0.02em`)
 *   **Subheadings & Body / Details**: **Barlow** (Regular to Medium, clean readability)
 
 ## 2. Logo Assets (SVG & Canva Rebuild)

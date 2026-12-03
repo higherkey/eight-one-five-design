@@ -11,12 +11,19 @@ export default function eleventy (eleventyConfig) {
   eleventyConfig.ignores.add("tools/**");
   eleventyConfig.ignores.add("plans/**");
   eleventyConfig.ignores.add("docs/branch-notes/**");
+  // Internal notes and the repository README are not site pages (plan D8)
+  eleventyConfig.ignores.add("docs/traces/**");
+  eleventyConfig.ignores.add("README.md");
 
   // Pass through copy for static assets
-  eleventyConfig.addPassthroughCopy("app.js");
+  eleventyConfig.addPassthroughCopy("css");
+  eleventyConfig.addPassthroughCopy("fonts");
+  eleventyConfig.addPassthroughCopy("assets");
+  eleventyConfig.addPassthroughCopy("_redirects");
+  eleventyConfig.addPassthroughCopy("llms.txt");
   eleventyConfig.addPassthroughCopy("brand_marks");
   eleventyConfig.addPassthroughCopy("brand_configurations_40.svg");
-  eleventyConfig.addPassthroughCopy("docs", { filter: ["**", "!branch-notes/**"] });
+  eleventyConfig.addPassthroughCopy("docs", { filter: ["**", "!branch-notes/**", "!traces/**"] });
   eleventyConfig.addPassthroughCopy("robots.txt");
   eleventyConfig.addPassthroughCopy("sitemap.xml");
   eleventyConfig.addPassthroughCopy("tectonic-siege");
