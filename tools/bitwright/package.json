@@ -1,0 +1,11 @@
+{
+  "name": "eight1five-bitwright-tools",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Pinned Bitwright Web Core and Harness Tools for the eight1five design site.",
+  "type": "module",
+  "dependencies": {
+    "@e1f/bitwright-webcore": "file:vendor/e1f-bitwright-webcore-0.2.0.tgz",
+    "@e1f/bitwright-harness-tools": "file:vendor/e1f-bitwright-harness-tools-0.2.2.tgz"
+  }
+}

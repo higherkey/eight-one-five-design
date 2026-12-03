@@ -79,10 +79,12 @@ Border	#1E293B	Deep Navy-Slate Border
 
 ### Typography
 
-We pair a geometric, slightly brutalist sans-serif with a high-readability UI font.
+We pair a geometric, slightly brutalist DIN-style sans with the reader's own system UI font. Space Grotesk and Inter were retired on 2026-12-03 because Bitwright Web Core bans them as overused defaults (`NO_BANNED_FONTS`).
 
-*   **Headings & Brand Marks**: `Space Grotesk` (Google Font, sans-serif)
-*   **Body & Interface Text**: `Inter` (Google Font, sans-serif)
+*   **Web headings & brand marks**: Bitwright Web Core `artisan` stack, `"Bahnschrift", "DIN Alternate", "Franklin Gothic Medium", "Nimbus Sans", sans-serif`. Optional progressive enhancement: one Latin subset of **Barlow SemiBold** (OFL), under 18 KB WOFF2, `font-display: optional`.
+*   **Web body & interface text**: system UI stack, `"Segoe UI", -apple-system, BlinkMacSystemFont, "Nimbus Sans", sans-serif`. No download.
+*   **Print, Canva and image assets**: **Barlow** (SemiBold or Bold for headings and logo text, Regular or Medium for body), since the system stacks above are not available in design tools.
+*   Generate the exact CSS, metric overrides and fluid scale with `bitwright-webcore typography --archetype artisan`.
 
 ---
 
@@ -123,7 +125,7 @@ Our primary logo mark is the **Solar Eclipse (CONFIG: SUN-08)**, symbolizing Ecc
 ### Logo SVGs
 
 #### Light Theme Logo (`logo-light.svg`)
-[logo-light.svg](file:///c:/Programming/eight-one-five-design/brand_marks/logo-light.svg)
+[logo-light.svg](../brand_marks/logo-light.svg)
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
   <!-- Solar Eclipse Logo (Light Theme) -->
@@ -135,7 +137,7 @@ Our primary logo mark is the **Solar Eclipse (CONFIG: SUN-08)**, symbolizing Ecc
 ```
 
 #### Dark Theme Logo (`logo-dark.svg`)
-[logo-dark.svg](file:///c:/Programming/eight-one-five-design/brand_marks/logo-dark.svg)
+[logo-dark.svg](../brand_marks/logo-dark.svg)
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
   <!-- Solar Eclipse Logo (Dark Theme) -->

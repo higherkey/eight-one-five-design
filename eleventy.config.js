@@ -7,11 +7,16 @@ export default function eleventy (eleventyConfig) {
     port: 8815
   });
 
+  // Developer tooling, internal plans and their READMEs are not site pages
+  eleventyConfig.ignores.add("tools/**");
+  eleventyConfig.ignores.add("plans/**");
+  eleventyConfig.ignores.add("docs/branch-notes/**");
+
   // Pass through copy for static assets
   eleventyConfig.addPassthroughCopy("app.js");
   eleventyConfig.addPassthroughCopy("brand_marks");
   eleventyConfig.addPassthroughCopy("brand_configurations_40.svg");
-  eleventyConfig.addPassthroughCopy("docs");
+  eleventyConfig.addPassthroughCopy("docs", { filter: ["**", "!branch-notes/**"] });
   eleventyConfig.addPassthroughCopy("robots.txt");
   eleventyConfig.addPassthroughCopy("sitemap.xml");
   eleventyConfig.addPassthroughCopy("tectonic-siege");
