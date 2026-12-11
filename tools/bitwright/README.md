@@ -41,3 +41,13 @@ npm ci
 1. In each source repository, check out the new commit and run `pnpm install --frozen-lockfile`, `pnpm build`, and `pnpm test`.
 2. Run `npm pack` in each package and copy the `.tgz` into `vendor/`.
 3. Update the version in `package.json` and the table above, then run `npm install` here and commit the lockfile change.
+
+## Fresh Codex session prompt
+
+> Work in this checkout. Verify the eight1five 2.0 redesign without editing or publishing it. First run the pinned Bitwright Harness CLI with the repository's verification configuration. Report each check result and any check it skipped. Record the resolved Webcore version and the audited artifacts. Confirm the clean CSS control passed, the physical-property control failed with CSS_LOGICAL_PROPERTIES, and a missing audit artifact was visibly reported. Check the homepage and the contact flow at desktop and mobile widths. Use synthetic form data and intercept the submission locally. Record whether verification ran through MCP or the pinned CLI and explain any fallback. Give the evidence before the final verdict.
+
+Pinned verification command from the checkout root:
+
+    node ./tools/bitwright/node_modules/@e1f/bitwright-harness-tools/dist/cli/index.js verify
+
+The current Codex CLI configuration lists both Bitwright MCP servers as enabled. The pinned CLI suites establish the deterministic baseline. A fresh Codex session still needs to demonstrate its own invocation and reporting. The website check uses the studio's public pages and excludes unrelated game bundles.

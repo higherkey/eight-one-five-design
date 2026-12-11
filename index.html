@@ -1,146 +1,64 @@
 ---
 layout: layouts/horizon.njk
-title: Software Built to Power Business
-description: eight1five design builds websites, web applications, workflow automation and targeted AI tools for small businesses, so owners spend less time fighting software.
+title: Websites and software for small businesses
+description: eight1five design builds custom websites and workflow software for small businesses.
 permalink: /index.html
+templateEngineOverride: njk
 ---
-<section class="hor-hero">
-  <div class="hor-hero__content">
-    <p class="hor-eyebrow">eight1five design &middot; Grounded Wisdom</p>
-    <h1 class="hor-hero__title">Software Built to Power Business. <span class="accent">Systems Engineered for Your Time.</span></h1>
-    <p class="hor-lead">We build websites, web applications, workflow automations and targeted AI tools, so you can cut digital chaos, scale operations, and get back to life.</p>
-    <div class="actions">
-      <a class="btn" href="/contact.html">Get in touch &rarr;</a>
-      <a class="btn-outline" href="/work.html">See client work</a>
+<section class="intro">
+  <div class="wrap intro__grid">
+    <div class="intro__copy">
+      <p class="eyebrow">Independent web &amp; software studio</p>
+      <h1>Good work deserves a better website.</h1>
+      <p class="lede">We design websites for small businesses and build software that takes repetitive work off their hands.</p>
+      <div class="actions">
+        <a class="button" href="/contact.html">Tell us what you need</a>
+        <a class="quiet-link" href="#selected-work">See our work</a>
+      </div>
     </div>
+    <figure class="intro__visual">
+      <div class="browser-frame">
+        <div class="browser-frame__bar" aria-hidden="true"><i></i><i></i><i></i><span>exagrow.com</span></div>
+        <img src="/assets/portfolio/exagrow-1280.webp" srcset="/assets/portfolio/exagrow-640.webp 640w, /assets/portfolio/exagrow-1280.webp 1280w" sizes="(min-width: 56.25rem) min(45vw, 40rem), 92vw" width="1280" height="800" alt="Screenshot of the Exagrow consulting website" fetchpriority="high">
+      </div>
+      <figcaption><span>Exagrow</span><span>Consulting website</span></figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="hor-section hor-section--alt" aria-labelledby="guide-title">
-  <div class="hor-float-num" aria-hidden="true">01</div>
-  <div class="hor-section__inner">
-    <p class="hor-tag">The guide &amp; three-step plan</p>
-    <div class="hor-stagger">
-      <div class="hor-stagger__item">
-        <h2 class="hor-head" id="guide-title">Stop wrestling software chaos.</h2>
-        <p class="hor-text">Most organizations lose hundreds of hours to brittle tools, manual data entry, and bloated software stacks. At eight1five design, we act as your technical guide, with senior engineering discipline, predictable systems, and complete transparency about how they work.</p>
+<section class="section wrap" id="selected-work" aria-labelledby="work-title">
+  <div class="section-heading">
+    <h2 id="work-title">Selected client work</h2>
+    <a class="quiet-link" href="/work.html">All client work</a>
+  </div>
+  <div class="tiles">
+    {% for p in work %}
+    <article class="tile">
+      <div class="tile__image">
+        <img src="/assets/portfolio/{{ p.image }}-640.webp" alt="{{ p.alt }}" width="640" height="400" loading="lazy" decoding="async">
       </div>
-      <div class="hor-stagger__item">
-        <ol class="steps">
-          <li>
-            <span class="steps__label">01 / AUDIT &amp; MAP</span>
-            <h3 class="steps__title">Locate friction</h3>
-            <p class="steps__text">We audit your tools and pinpoint where work gets stuck.</p>
-          </li>
-          <li>
-            <span class="steps__label">02 / ENGINEER &amp; AUTOMATE</span>
-            <h3 class="steps__title">Clean systems</h3>
-            <p class="steps__text">We build reliable websites, web applications, APIs and pipelines.</p>
-          </li>
-          <li>
-            <span class="steps__label">03 / LAUNCH &amp; REST</span>
-            <h3 class="steps__title">Reclaim your time</h3>
-            <p class="steps__text">Fast, edge-hosted sites and clear operations you can understand.</p>
-          </li>
-        </ol>
+      <div class="tile__copy">
+        <p class="eyebrow">{{ p.kind }}</p>
+        <h3><a href="/work.html#{{ p.name | slugify }}">{{ p.name }}</a></h3>
+        <p>{{ p.tagline }}</p>
       </div>
-    </div>
+    </article>
+    {% endfor %}
   </div>
 </section>
 
-<section class="hor-section hor-section--dark" aria-labelledby="services-title">
-  <div class="hor-float-num" aria-hidden="true">02</div>
-  <div class="hor-section__inner">
-    <h2 class="hor-tag" id="services-title">Core studio capabilities</h2>
-    <ul class="hor-services">
-      <li class="hor-service">
-        <span class="hor-service__index" aria-hidden="true">i.</span>
-        <div>
-          <h3 class="hor-service__name">Websites for small businesses</h3>
-          <p class="hor-service__desc">Fast, accessible websites built from your real business facts, with design directions you choose from and refine with us.</p>
-        </div>
-      </li>
-      <li class="hor-service">
-        <span class="hor-service__index" aria-hidden="true">ii.</span>
-        <div>
-          <h3 class="hor-service__name">Full-stack web systems &amp; APIs</h3>
-          <p class="hor-service__desc">Web applications and APIs built on clean architectures that behave predictably under real load.</p>
-        </div>
-      </li>
-      <li class="hor-service">
-        <span class="hor-service__index" aria-hidden="true">iii.</span>
-        <div>
-          <h3 class="hor-service__name">Workflow automation &amp; integrations</h3>
-          <p class="hor-service__desc">Automating repetitive administrative work with predictable logic, so your team gets focus and speed back.</p>
-        </div>
-      </li>
-      <li class="hor-service">
-        <span class="hor-service__index" aria-hidden="true">iv.</span>
-        <div>
-          <h3 class="hor-service__name">Targeted AI integration</h3>
-          <p class="hor-service__desc">AI added to existing software where it helps, with a person reviewing what matters.</p>
-        </div>
-      </li>
-      <li class="hor-service">
-        <span class="hor-service__index" aria-hidden="true">v.</span>
-        <div>
-          <h3 class="hor-service__name">Interactive experiences &amp; restorative play</h3>
-          <p class="hor-service__desc">Games and multiplayer platforms built around meaningful play.</p>
-        </div>
-      </li>
-    </ul>
+<section class="section section--warm" aria-labelledby="services-title">
+  <div class="wrap editorial">
+    <div><p class="eyebrow">What we build</p><h2 id="services-title">Start with what your business needs.</h2></div>
+    <dl class="services">
+      <div><dt>Websites</dt><dd>Show what you do and give customers a clear way to book, call, or ask for a quote.</dd></div>
+      <div><dt>Web applications</dt><dd>Build a tool around a job your team does often, from an intake form to a customer portal.</dd></div>
+      <div><dt>Workflow automation</dt><dd>Connect the tools you already use and cut the work you repeat by hand.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="hor-section hor-section--alt" aria-labelledby="hub-title">
-  <div class="hor-float-num" aria-hidden="true">03</div>
-  <div class="hor-section__inner">
-    <h2 class="hor-section-title" id="hub-title">What we make</h2>
-    <div class="hub">
-      <a class="hub__card" href="/work.html">
-        <p class="hor-tag">For small businesses</p>
-        <h3 class="hub__title">Client work &rarr;</h3>
-        <p class="hor-text">Websites and web systems we have built for local businesses and consultants.</p>
-      </a>
-      <a class="hub__card" href="/products.html">
-        <p class="hor-tag">From the studio</p>
-        <h3 class="hub__title">Products &rarr;</h3>
-        <p class="hor-text">Our own platforms, tools and games, from multiplayer board games to the tools we use to build websites.</p>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="hor-section" aria-labelledby="pillars-title">
-  <div class="hor-float-num" aria-hidden="true">04</div>
-  <div class="hor-section__inner">
-    <h2 class="hor-tag" id="pillars-title">The five canonical pillars</h2>
-    <div class="hor-pillars">
-      <div class="hor-pillar">
-        <p class="hor-pillar__num">Pillar I</p>
-        <h3 class="hor-pillar__name">Work &amp; Play</h3>
-        <p class="hor-pillar__desc">Diligent labor is incomplete without satisfying rest and play alongside all the hard work under the sun.</p>
-      </div>
-      <div class="hor-pillar">
-        <p class="hor-pillar__num">Pillar II</p>
-        <h3 class="hor-pillar__name">Wisdom</h3>
-        <p class="hor-pillar__desc">Recognize system boundaries with preparation and humility.</p>
-      </div>
-      <div class="hor-pillar">
-        <p class="hor-pillar__num">Pillar III</p>
-        <h3 class="hor-pillar__name">Under the Sun</h3>
-        <p class="hor-pillar__desc">Operate in complete daylight without dark patterns or addictive loops.</p>
-      </div>
-      <div class="hor-pillar">
-        <p class="hor-pillar__num">Pillar IV</p>
-        <h3 class="hor-pillar__name">Subtle Nobility</h3>
-        <p class="hor-pillar__desc">Software as a quiet, competent advisor through immediate response.</p>
-      </div>
-      <div class="hor-pillar">
-        <p class="hor-pillar__num">Pillar V</p>
-        <h3 class="hor-pillar__name">Essential Void</h3>
-        <p class="hor-pillar__desc">What we leave out is as critical as what we put in. Silence speaks.</p>
-      </div>
-    </div>
-  </div>
+<section class="section wrap closer">
+  <div><h2>What would make your work easier?</h2><p>Tell us what you’re working on and where it gets stuck.</p></div>
+  <a class="button" href="/contact.html">Start a conversation</a>
 </section>
