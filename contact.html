@@ -1,82 +1,21 @@
 ---
 layout: layouts/horizon.njk
-title: Contact — Connect & Collaborate
-activeTab: contact
+title: Contact
+description: Talk with eight1five design about a website, web application, or workflow automation project.
 permalink: /contact.html
 ---
-<!-- Asymmetric Hero Banner -->
-    <section class="hor-hero">
-      <div class="hor-hero__content">
-        <p class="hor-eyebrow">eight1five design &middot; Contact</p>
-        <h1 class="hor-hero__title hor-hero__title--page">
-          Connect &amp; <span class="accent">Collaborate.</span>
-        </h1>
-        <p class="hor-lead">
-          Interested in building high-performance web products, automating brittle administrative workflows, or integrating targeted AI tools into your business? Let's connect.
-        </p>
-      </div>
-    </section>
-
-    <!-- Staggered Contact Form & Details Section -->
-    <section class="hor-section hor-section--alt">
-      <div class="hor-float-num" aria-hidden="true">01</div>
-      <div class="hor-section__inner">
-        <p class="hor-tag">Get In Touch</p>
-
-        <div class="hor-contact-grid">
-          
-          <!-- Contact Info Column -->
-          <div class="hor-contact-card">
-            <h3 class="hor-head">Direct Channels</h3>
-            <p class="hor-text">
-              Whether you have an automation roadblock, a legacy system to convert into REST APIs, or need senior web architecture, we'd love to discuss.
-            </p>
-
-            <div class="contact-channels">
-              <div>
-                <span class="hor-form-label">EMAIL DIRECT</span>
-                <a href="mailto:isaac@eight1fivedesign.com">isaac@eight1fivedesign.com</a>
-              </div>
-              <hr class="rule">
-              <div>
-                <span class="hor-form-label">LINKEDIN</span>
-                <a href="https://www.linkedin.com/company/eight1fivedesign" target="_blank" rel="noopener noreferrer">linkedin.com/company/eight1fivedesign</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Contact Form Panel -->
-          <div class="hor-contact-card--alt">
-            <h3 class="hor-head">Dispatch a Message</h3>
-            
-            <form id="contact-form" action="https://formsubmit.co/isaac@eight1fivedesign.com" method="POST" class="hor-form">
-              <input type="hidden" name="_subject" value="New Contact Inquiry — eight1five design">
-              <input type="hidden" name="_captcha" value="false">
-              <div class="hor-form-row">
-                <div>
-                  <label for="contact-name" class="hor-form-label">YOUR NAME</label>
-                  <input type="text" id="contact-name" name="name" class="hor-form-input" placeholder="e.g. Jane Doe" required>
-                </div>
-                <div>
-                  <label for="contact-email" class="hor-form-label">YOUR EMAIL</label>
-                  <input type="email" id="contact-email" name="email" class="hor-form-input" placeholder="e.g. client@domain.com" required>
-                </div>
-              </div>
-
-              <div>
-                <label for="contact-subject" class="hor-form-label">SUBJECT INQUIRY</label>
-                <input type="text" id="contact-subject" name="subject" class="hor-form-input" placeholder="e.g. Web Engineering / Workflow Automation Audit" required>
-              </div>
-
-              <div>
-                <label for="contact-message" class="hor-form-label">DETAILED DESCRIPTION</label>
-                <textarea id="contact-message" name="message" rows="5" class="hor-form-textarea" placeholder="Describe your operational goals, friction points, or project scope..." required></textarea>
-              </div>
-
-              <button type="submit" class="btn">Dispatch Message &rarr;</button>
-            </form>
-          </div>
-
-        </div>
-      </div>
-    </section>
+<section class="wrap contact-layout">
+  <header class="page-head">
+    <p class="eyebrow">Contact</p>
+    <h1>Tell us what you need.</h1>
+    <p class="lede">Tell us a little about your business, what’s getting in the way, and what you’d like to change.</p>
+    <a class="quiet-link" href="mailto:isaac@eight1fivedesign.com">isaac@eight1fivedesign.com</a>
+  </header>
+  <form id="contact-form" class="contact-form" action="https://formsubmit.co/isaac@eight1fivedesign.com" method="POST" aria-label="Project inquiry">
+    <div><label for="contact-name">Name</label><input type="text" id="contact-name" name="name" autocomplete="name" required></div>
+    <div><label for="contact-email">Email</label><input type="email" id="contact-email" name="email" autocomplete="email" required></div>
+    <div><label for="contact-subject">What are you working on?</label><input type="text" id="contact-subject" name="subject" required></div>
+    <div><label for="contact-message">Tell us a little about it</label><textarea id="contact-message" name="message" rows="5" required></textarea></div>
+    <button class="button" type="submit">Send inquiry</button>
+  </form>
+</section>

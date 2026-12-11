@@ -42,45 +42,41 @@
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-
-  <header class="lab-strip">
-    <a href="/" class="lab-strip__logo">
-      <img src="/brand_marks/logo-dark.svg" alt="" width="40" height="40">
-      <span>eight1five design</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <ul class="lab-strip__links">
-        {%- for item in site.nav %}
-        {%- set isCurrent = page.url == item.url or (item.url == "/" and page.url == "/index.html") or activeTab == item.label | lower %}
-        <li><a href="{{ item.url }}"{% if isCurrent %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
-        {%- endfor %}
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a href="/" class="wordmark">
+        <img src="/brand_marks/logo-dark.svg" alt="" width="32" height="32">
+        <span>eight1five design</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="site-nav">
+          {%- for item in site.nav %}
+          {%- set isCurrent = page.url == item.url or (item.url == "/" and page.url == "/index.html") %}
+          <li><a href="{{ item.url }}"{% if isCurrent %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="content">
-    <div class="hor-page">
-      {{ content | safe }}
-    </div>
+  <main id="content" class="hor-page">
+    {{ content | safe }}
   </main>
 
-  <footer class="hor-footer">
-    <p>Eight One Five Design LLC (e1F). "So I recommend having fun... along with all the hard work God gives you under the sun." Ecclesiastes 8:15</p>
-    <ul class="hor-footer__links">
-      <li><a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">{% include "icons/linkedin.svg" %}<span>LinkedIn</span></a></li>
-      <li><a href="/privacy.html">Privacy</a></li>
-      <li><a href="/terms.html">Terms</a></li>
-    </ul>
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div>
+        <p>Eight One Five Design LLC</p>
+        <p>“So I recommend having fun...” · Ecclesiastes 8:15</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-nav">
+          <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
   </footer>
-
-  <script>
-    (function () {
-      var header = document.querySelector('.lab-strip');
-      if (!header) return;
-      function onScroll() { header.classList.toggle('scrolled', window.scrollY > 25); }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-    })();
-  </script>
 </body>
 </html>

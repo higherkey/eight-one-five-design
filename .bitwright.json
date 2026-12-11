@@ -1,0 +1,21 @@
+{
+  "verify": {
+    "checks": [
+      {
+        "id": "build",
+        "command": "npm run build",
+        "timeoutMs": 120000
+      },
+      {
+        "id": "webcore",
+        "command": "npm run audit:site",
+        "timeoutMs": 120000
+      },
+      {
+        "id": "webcore-controls",
+        "command": "npm run audit:control",
+        "timeoutMs": 60000
+      }
+    ]
+  }
+}

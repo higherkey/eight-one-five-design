@@ -7,6 +7,8 @@
   "scripts": {
     "build:css": "tailwindcss -i ./style.css -o ./_site/style.css --minify",
     "build": "eleventy && npm run build:css",
+    "audit:site": "node tools/bitwright/audit-site.mjs",
+    "audit:control": "node tools/bitwright/audit-site.mjs --control",
     "dev": "eleventy --serve --port=8815"
   },
   "keywords": [],

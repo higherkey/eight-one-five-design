@@ -1,29 +1,19 @@
 ---
 layout: layouts/horizon.njk
-title: Client Work
-description: Websites and web systems eight1five design has built for small businesses and consultants.
+title: Client work
+description: Websites and software eight1five design has built for small businesses and consultants.
 permalink: /work.html
-activeTab: work
 templateEngineOverride: njk
 ---
-<section class="hor-hero">
-  <div class="hor-hero__content">
-    <p class="hor-eyebrow">eight1five design &middot; Client work</p>
-    <h1 class="hor-hero__title hor-hero__title--page">Websites that work <span class="accent">for small businesses.</span></h1>
-    <p class="hor-lead">Sites and systems we have built for local businesses and consultants: fast, accessible, and built from the real facts of each business.</p>
-    <div class="actions">
-      <a class="btn" href="/contact.html">Start a project &rarr;</a>
-      <a class="btn-outline" href="/products.html">See our products</a>
-    </div>
-  </div>
+<header class="page-head wrap">
+  <p class="eyebrow">Client work</p>
+  <h1>Built around the business.</h1>
+  <p class="lede">A look at the job each client needed done and the website we built to help.</p>
+</header>
+<section class="wrap listings" aria-label="Client projects">
+  {% for p in work %}{% include "partials/project.njk" %}{% endfor %}
 </section>
-
-<section class="hor-section hor-section--alt" aria-label="Client projects">
-  <div class="hor-section__inner">
-    <div class="projects">
-      {%- for p in work %}
-      {% include "partials/project.njk" %}
-      {%- endfor %}
-    </div>
-  </div>
+<section class="section wrap closer">
+  <div><h2>Have a project in mind?</h2><p>Tell us what your current site needs to do better.</p></div>
+  <a class="button" href="/contact.html">Start a conversation</a>
 </section>

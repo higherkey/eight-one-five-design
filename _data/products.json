@@ -3,10 +3,10 @@
     "name": "Bitwright",
     "kind": "Website platform · in development",
     "tagline": "From a business URL to three reviewed website directions",
-    "description": "Bitwright reads a small business's current site and verified facts, then builds three distinct design concepts for review. Its design checks (contrast, typography, accessibility and markup rules) run on every page, including this website.",
+    "description": "We are building Bitwright to help a designer turn a small-business lead into a proposal. It gathers business facts, produces concept options and gives the operator a place to review the work before sharing it.",
     "tags": ["Verified business facts", "Three design concepts", "Automated design checks", "Static, fast output"],
     "diagram": "bitwright",
-    "diagramCaption": "How a Bitwright website run works. Staged previews are planned for version 1.0.",
+    "diagramCaption": "The planned Bitwright proposal workflow.",
     "gallery": ["bitwright-concept-1", "bitwright-concept-2", "bitwright-concept-3"],
     "galleryCaption": "Three concepts generated for a fictional test business.",
     "status": "Private · in development"
