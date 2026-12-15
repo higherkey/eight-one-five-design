@@ -2,9 +2,9 @@
   {
     "name": "Exagrow",
     "kind": "Client project · consulting",
-    "tagline": "From a mismatched WordPress site to a fast, focused web presence",
-    "description": "We replaced a generic WordPress site with a modern, fast website for an AI consulting and business operations firm. The layout and typography are built to hold attention and lead readers to a consultation.",
-    "tags": ["WordPress migration", "Editorial layout", "Edge hosting", "Consultation-focused"],
+    "tagline": "From a mismatched Squarespace site to a fast, focused web presence",
+    "description": "We replaced a generic Squarespace site with a modern, fast website for an AI consulting and business operations firm. The layout and typography are built to hold attention and lead readers to a consultation.",
+    "tags": ["Squarespace migration", "Editorial layout", "Edge hosting", "Consultation-focused"],
     "image": "exagrow",
     "alt": "Exagrow website home page",
     "url": "https://exagrow.com/",
