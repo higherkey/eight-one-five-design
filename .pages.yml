@@ -1,0 +1,38 @@
+content:
+  - name: contact
+    label: Contact
+    type: file
+    path: content/contact.json
+    fields:
+      - name: phone
+        type: string
+      - name: address
+        type: string
+      - name: email
+        type: string
+      - name: bookingUrl
+        type: string
+  - name: posts
+    label: Posts
+    type: file
+    path: content/posts.json
+    list: true
+    fields:
+      - name: slug
+        type: string
+      - name: title
+        type: string
+      - name: body
+        type: text
+      - name: status
+        type: string
+  - name: photos
+    label: Photos
+    type: file
+    path: content/photos.json
+    list: true
+    fields:
+      - name: url
+        type: string
+      - name: alt
+        type: string
