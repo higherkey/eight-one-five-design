@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "owner-edited",
+    "title": "Step8 owner edited",
+    "body": "Edited by the owner in the Step 8 mini test.",
+    "status": "published"
+  },
+  {
+    "slug": "step8-draft",
+    "title": "Step8 draft secret",
+    "body": "Draft body that must not render.",
+    "status": "draft"
+  }
+]

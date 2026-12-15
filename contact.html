@@ -85,6 +85,17 @@ permalink: /contact.html
     </section>
 
     <!-- Footer -->
+    <section class="hor-section" aria-label="Owner content">
+      <div class="hor-section__inner">
+        <h2 class="hor-head">Studio updates</h2>
+        {% if siteContent.contact.phone %}<p class="hor-text">Phone: <a href="tel:{{ siteContent.contact.phone }}">{{ siteContent.contact.phone }}</a></p>{% endif %}
+        {% if siteContent.contact.email %}<p class="hor-text">Email: <a href="mailto:{{ siteContent.contact.email }}">{{ siteContent.contact.email }}</a></p>{% endif %}
+        {% if siteContent.contact.bookingUrl %}<p class="hor-text">Booking: <a href="{{ siteContent.contact.bookingUrl }}">{{ siteContent.contact.bookingUrl }}</a></p>{% endif %}
+        {% for photo in siteContent.photos %}<img src="{{ photo.url }}" alt="{{ photo.alt }}" width="1600" height="900" style="max-width:100%;height:auto;">{% endfor %}
+        {% for post in siteContent.posts %}{% if post.status == "published" %}<article><h3>{{ post.title }}</h3><p>{{ post.body }}</p></article>{% endif %}{% endfor %}
+      </div>
+    </section>
+
     <footer class="hor-footer">
       <p>Eight One Five Design LLC (e1F) | "So I recommend having fun... along with all the hard work God gives you under the sun." &mdash; Ecclesiastes 8:15</p>
       <div style="display:flex; align-items:center; gap:1.75rem;">
