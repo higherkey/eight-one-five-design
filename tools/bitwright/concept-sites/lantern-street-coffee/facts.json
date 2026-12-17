@@ -34,6 +34,13 @@
   ],
   "scrapedLogos": [],
   "scrapedColors": [],
-  "storefrontPhotos": [],
+  "storefrontPhotos": [
+    "https://images.pexels.com/photos/31906765/pexels-photo-31906765.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://images.pexels.com/photos/29621584/pexels-photo-29621584.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://images.pexels.com/photos/30175124/pexels-photo-30175124.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://images.pexels.com/photos/6640256/pexels-photo-6640256.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://images.pexels.com/photos/22679448/pexels-photo-22679448.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://images.pexels.com/photos/4913361/pexels-photo-4913361.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  ],
   "rawTextContent": "Fictional business made up for a Bitwright concept site. Not a real business. Neighborhood coffee shop in an old hardware store. We roast in house, Priya bakes, and the long table is for everybody. Priya and Tom Kessler opened Lantern Street Coffee in May 2021 in the old Harlow Hardware building. The wood floors are original. Tom roasts small batches twice a week, and our blends are named after streets in town. Priya bakes everything in the case; cardamom buns are Saturdays only. 28 seats inside plus the patio when it's warm. Email hello.lanternstreet@example.com. House blends: Lantern Street, Mill Road and Depot Dark, $16 for 12 oz. Cardamom buns are Saturdays only. Open mic on the first Friday of the month at 6:30. The back room seats up to 20 for private events after close."
 }
