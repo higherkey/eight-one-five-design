@@ -1,6 +1,6 @@
 # eight1five SB7 rerun inputs
 
-Inputs for a Bitwright run on the eight1five design homepage. Nothing here is part of the site build (`tools/**` is ignored by Eleventy).
+Inputs for a Bitwright run on the eight1five design homepage. The direct call to action is **Start your project**, which leads into the project form (not a plain "contact us"). Nothing here is part of the site build (`tools/**` is ignored by Eleventy).
 
 - `facts.json`: the business facts Bitwright may use (pass with `--footprint`). Everything in it comes from the current site and its client work. Scope is small business websites only.
 - `copy.json`: StoryBrand (SB7) homepage copy (pass with `--narrative`). It passes Bitwright's grounding check against `facts.json`.
@@ -14,7 +14,9 @@ In SB7 the customer is the hero and the business is the guide, so on this homepa
 
 ## Open before a live run
 
-- `phoneNumber` and `physicalAddress` are blank because the site lists neither. The J1 gate checks for contact information, so fill these in (a city is enough for the address) or expect J1 to stop the run.
+- `phoneNumber` and `physicalAddress` are blank on purpose: no phone number goes on the site. Contact is `isaac@eight1fivedesign.com` plus the project form. J1 is a model judgment ("real business identity, valid contact information and sufficient qualification evidence", threshold 0.85) over the whole input, `rawTextContent` included, and that text names the email and the form. If J1 still stops the run on contact, add a city to `physicalAddress` before anything else. Do not change Bitwright's code for this.
+- `content/contact.json` holds the email. Copy it to `dist-portals/eight1five-sb7/public/content/contact.json` before compiling so the pages show it. With no phone, Bitwright's call-to-action buttons point to the page's `#contact` section.
+- Bitwright does not render forms. When the chosen concept is built into the site, the `#contact` section gets the project form from `src/contact.html` (it posts to formsubmit for the same email).
 - No brand colour is set. Pass `--brand '#hex'` if you want one; otherwise Bitwright uses its default.
 - Proof uses Exagrow only. Amy's Bakes is left out until it is ready to show.
 

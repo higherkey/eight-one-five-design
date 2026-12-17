@@ -1,0 +1,39 @@
+{
+  "businessName": "Lantern Street Coffee",
+  "physicalAddress": "214 Lantern Street, Harlow Creek",
+  "phoneNumber": "(555) 010-0188",
+  "operatingHours": {
+    "Mon–Fri": "6:30 AM – 4:00 PM",
+    "Sat": "7:00 AM – 3:00 PM",
+    "Sun": "8:00 AM – 1:00 PM"
+  },
+  "reviewCount": 0,
+  "customerQuotes": [
+    {
+      "quote": "Best cortado in the county and the buns are worth the early alarm.",
+      "author": "Marisol Vega"
+    },
+    {
+      "quote": "Cozy, friendly, great Wi-Fi. My Tuesday office.",
+      "author": "Kelsey Ng"
+    },
+    {
+      "quote": "Open mic night is the best thing in Harlow Creek.",
+      "author": "Theo Brandt"
+    }
+  ],
+  "services": [
+    "Espresso & drip",
+    "House-roasted beans",
+    "Bakery",
+    "Light lunch",
+    "Open mic (first Friday)",
+    "Latte art class (monthly)",
+    "Private events up to 20",
+    "Free Wi-Fi"
+  ],
+  "scrapedLogos": [],
+  "scrapedColors": [],
+  "storefrontPhotos": [],
+  "rawTextContent": "Fictional business made up for a Bitwright concept site. Not a real business. Neighborhood coffee shop in an old hardware store. We roast in house, Priya bakes, and the long table is for everybody. Priya and Tom Kessler opened Lantern Street Coffee in May 2021 in the old Harlow Hardware building. The wood floors are original. Tom roasts small batches twice a week, and our blends are named after streets in town. Priya bakes everything in the case; cardamom buns are Saturdays only. 28 seats inside plus the patio when it's warm. Email hello.lanternstreet@example.com. House blends: Lantern Street, Mill Road and Depot Dark, $16 for 12 oz. Cardamom buns are Saturdays only. Open mic on the first Friday of the month at 6:30. The back room seats up to 20 for private events after close."
+}

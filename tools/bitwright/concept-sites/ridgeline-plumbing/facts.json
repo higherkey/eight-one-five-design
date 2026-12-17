@@ -1,0 +1,40 @@
+{
+  "businessName": "Ridgeline Plumbing & Drain",
+  "physicalAddress": "Serving Harlow Creek, Elm Bend, Fairmont Ridge, Westvale and Stony Point",
+  "phoneNumber": "(555) 010-0142",
+  "operatingHours": {
+    "Mon–Fri": "7:00 AM – 6:00 PM",
+    "Sat": "8:00 AM – 12:00 PM",
+    "Sun": "Closed (emergency line 24/7)"
+  },
+  "reviewCount": 0,
+  "customerQuotes": [
+    {
+      "quote": "Called at 7 AM with water under the sink, Dale was here by 9. Price was what he said on the phone.",
+      "author": "Carol Fenwick"
+    },
+    {
+      "quote": "Megan called back within ten minutes. Fair price on our sump pump.",
+      "author": "Hank Delacroix"
+    },
+    {
+      "quote": "Same plumber both visits, which I really liked.",
+      "author": "Rita M. Sandoval"
+    }
+  ],
+  "services": [
+    "Emergency plumbing (24/7)",
+    "Drain cleaning",
+    "Water heater repair & replacement",
+    "Tankless water heaters",
+    "Leak detection",
+    "Repiping",
+    "Sump pumps",
+    "Backflow testing",
+    "Faucets, toilets & disposals"
+  ],
+  "scrapedLogos": [],
+  "scrapedColors": [],
+  "storefrontPhotos": [],
+  "rawTextContent": "Fictional business made up for a Bitwright concept site. Not a real business. Family-owned plumbing in Harlow Creek since 2009. Flat-rate pricing, quoted before we start. The plumber who calls back. Dale Ostrander started Ridgeline in 2009 after years with a big regional outfit, because he wanted customers to get the same plumber twice. We're a small crew with three trucks. Megan runs the office and the schedule. We quote a flat price before any work starts, and we call you back the same day. Email ridgelineoffice@example.com. Standard drain cleaning is $149 flat, quoted before we start. Emergency line open 24/7. Water heater over 10 years old? Ask us to check it next time we're out. No charge for the check."
+}
