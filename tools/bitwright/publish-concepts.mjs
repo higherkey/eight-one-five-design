@@ -19,7 +19,7 @@ function walk(dir) {
 
 for (const job of jobs) {
   const from = path.join(portals, job.lead, "public");
-  if (!fs.existsSync(from)) { console.error(`skip ${job.slug}: ${from} not found`); continue; }
+  if (!fs.existsSync(path.join(from, "concept-1"))) { console.error(`skip ${job.slug}: ${from} not found`); continue; }
   const to = path.join(out, job.slug);
   fs.rmSync(to, { recursive: true, force: true });
   fs.cpSync(from, to, { recursive: true });
