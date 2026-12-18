@@ -1,0 +1,58 @@
+/* bitwright-source-inputs-sha256:fa32663488915a5adabe809d7a34af9f48bff13059a74abb196d462fbb8c2f48 */
+@view-transition { navigation: auto; }
+:root {
+  --bitwright-primary: #ffb627;
+  --bitwright-accent: #ffb627;
+  --bitwright-rule: #ffb627;
+  --bitwright-surface: #0f2233;
+  --bitwright-text: #f5f9fc;
+  --bitwright-display: #f5f9fc;
+  --bitwright-on-accent: #0f2233;
+  --bitwright-deep: #0f2233;
+  --bitwright-on-deep: #f5f9fc;
+  --bitwright-raised: color-mix(in oklab, var(--bitwright-surface) 94%, var(--bitwright-text));
+  --bitwright-font-display: Rockwell, "Rockwell Nova", "Roboto Slab", "DejaVu Serif", serif;
+  --bitwright-font-body: "Avenir Next", Avenir, Montserrat, Corbel, "URW Gothic", sans-serif;
+  --bw-radius: 6px;
+  --bw-w1: 2px; --bw-w2: 4px; --bw-w3: 5px; --bw-w4: 8px;
+  --bw-space: 0.75;
+  --bw-case: uppercase;
+}
+* { box-sizing: border-box; margin-block: 0; margin-inline: 0; padding-block: 0; padding-inline: 0; }
+body { background-color: var(--bitwright-surface); color: var(--bitwright-text); font-family: var(--bitwright-font-body); line-height: 1.6; }
+h1, h2, h3 { font-family: var(--bitwright-font-display); color: var(--bitwright-display); line-height: 1.15; text-transform: var(--bw-case); }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.4rem, 3vw, 2.1rem); }
+ol, ul { padding-inline-start: 1.25rem; }
+img, svg { display: block; inline-size: 100%; block-size: auto; }
+.bitwright-concept-bar { position: sticky; inset-block-start: 0; z-index: 100; display: flex; flex-wrap: wrap; gap: 0.5rem; padding-block: 0.5rem; padding-inline: 1rem; background-color: #111827; }
+.bitwright-concept-bar a { display: inline-flex; align-items: center; min-height: 48px; color: #ffffff; text-decoration: none; font-family: system-ui, sans-serif; font-size: 0.875rem; padding-inline: 0.75rem; border-radius: 4px; }
+.bitwright-concept-bar a.active { background-color: var(--bitwright-accent); color: var(--bitwright-on-accent); }
+.bw-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; min-width: 48px; padding-inline: 1.5rem; background-color: var(--bitwright-accent); color: var(--bitwright-on-accent); text-decoration: none; border-radius: var(--bw-radius); font-weight: 600; }
+.bw-link { display: inline-flex; align-items: center; min-height: 48px; color: var(--bitwright-text); font-weight: 600; }
+a:focus-visible { outline: var(--bw-w3) solid var(--bitwright-text); outline-offset: 2px; }
+blockquote p { font-size: 1.15rem; font-style: italic; }
+figcaption { font-weight: 600; }
+.bw-hours { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; }
+.bw-hours dt { font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { * { animation: none; transition: none; } }
+
+.ab-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: calc(1rem * var(--bw-space)); padding-inline: 1.25rem; }
+.ab-name { font-family: var(--bitwright-font-display); font-weight: 700; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.ab-grid { display: grid; gap: 0.75rem; padding-block: calc(0.75rem * var(--bw-space)); padding-inline: 0.75rem; grid-template-columns: 1fr; grid-auto-flow: dense; }
+.ab-tile { background-color: var(--bitwright-raised); border-radius: var(--bw-radius); padding-block: calc(1.75rem * var(--bw-space)); padding-inline: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.ab-tile h1, .ab-tile h2 { color: var(--bitwright-text); }
+.ab-media { padding-block: 0; padding-inline: 0; overflow: hidden; }
+.ab-stat { background-color: var(--bitwright-accent); color: var(--bitwright-on-accent); justify-content: center; }
+.ab-big { font-family: var(--bitwright-font-display); font-size: 3.5rem; line-height: 1; font-weight: 700; }
+.ab-plan ol { display: grid; gap: 0.75rem; }
+.ab-success { background-color: var(--bitwright-deep); color: var(--bitwright-on-deep); }
+.ab-success h2 { color: var(--bitwright-on-deep); }
+@media (min-width: 900px) {
+  .ab-grid { grid-template-columns: repeat(4, 1fr); }
+  .ab-hero { grid-column: span 2; grid-row: span 2; justify-content: center; }
+  .ab-media { grid-column: span 2; }
+  .ab-problem, .ab-plan { grid-column: span 2; }
+  .ab-success { grid-column: span 3; }
+  .ab-contact { grid-column: span 4; }
+}

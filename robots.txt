@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /concepts/
 
 Sitemap: https://eight1fivedesign.com/sitemap.xml

@@ -40,6 +40,8 @@ export default function eleventy (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("seeded-courier.html");
   eleventyConfig.addPassthroughCopy("nested-terminals");
   eleventyConfig.addPassthroughCopy("nested-terminals.html");
+  // Bitwright concept output (tools/bitwright/publish-concepts.mjs): static pages, copied as-is
+  eleventyConfig.addPassthroughCopy("concepts");
 
   return {
     dir: {
