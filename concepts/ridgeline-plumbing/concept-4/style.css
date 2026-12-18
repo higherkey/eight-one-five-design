@@ -1,0 +1,46 @@
+/* bitwright-source-inputs-sha256:61a79ae10c2bf21383342dd9305181764289cbfb3fbdc9dc4fc453b03d260911 */
+@view-transition { navigation: auto; }
+:root {
+  --bitwright-primary: #0D2C54;
+  --bitwright-accent: #5e6a7a;
+  --bitwright-surface: #f5f9fe;
+  --bitwright-text: #10161f;
+  --bitwright-display: #1c2a3c;
+  --bitwright-font-display: Optima, Candara, "Noto Sans", sans-serif;
+  --bitwright-font-body: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, monospace;
+}
+* { box-sizing: border-box; margin-block: 0; margin-inline: 0; padding-block: 0; padding-inline: 0; }
+body { background-color: var(--bitwright-surface); color: var(--bitwright-text); font-family: var(--bitwright-font-body); line-height: 1.6; }
+h1, h2, h3 { font-family: var(--bitwright-font-display); color: var(--bitwright-display); line-height: 1.15; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.4rem, 3vw, 2.1rem); }
+ol, ul { padding-inline-start: 1.25rem; }
+img, svg { display: block; inline-size: 100%; block-size: auto; }
+.bitwright-concept-bar { position: sticky; inset-block-start: 0; z-index: 100; display: flex; flex-wrap: wrap; gap: 0.5rem; padding-block: 0.5rem; padding-inline: 1rem; background-color: #111827; }
+.bitwright-concept-bar a { display: inline-flex; align-items: center; min-height: 48px; color: #ffffff; text-decoration: none; font-family: system-ui, sans-serif; font-size: 0.875rem; padding-inline: 0.75rem; border-radius: 4px; }
+.bitwright-concept-bar a.active { background-color: var(--bitwright-accent); }
+.bw-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; min-width: 48px; padding-inline: 1.5rem; background-color: var(--bitwright-accent); color: #ffffff; text-decoration: none; border-radius: 4px; font-weight: 600; }
+.bw-link { display: inline-flex; align-items: center; min-height: 48px; color: var(--bitwright-text); font-weight: 600; }
+a:focus-visible { outline: 3px solid var(--bitwright-text); outline-offset: 2px; }
+blockquote p { font-size: 1.15rem; font-style: italic; }
+figcaption { font-weight: 600; }
+.bw-hours { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; }
+.bw-hours dt { font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { * { animation: none; transition: none; } }
+
+.jp-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1rem; padding-inline: 2rem; }
+.jp-name { font-family: var(--bitwright-font-display); font-size: 1.25rem; color: var(--bitwright-display); }
+.jp-start { display: grid; gap: 1.25rem; padding-block: 3rem; padding-inline: 2rem; max-inline-size: 60rem; margin-inline: auto; }
+.jp-kicker { font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; }
+.jp-lede { font-size: 1.2rem; max-inline-size: 42ch; }
+.jp-art { max-block-size: 16rem; overflow: hidden; border-radius: 4px; }
+.jp-trail, .jp-guide { padding-block: 3rem; padding-inline: 2rem; max-inline-size: 60rem; margin-inline: auto; display: grid; gap: 1.5rem; }
+.jp-path { list-style: none; padding-inline-start: 0; display: grid; gap: 0; border-inline-start: 4px solid var(--bitwright-accent); margin-inline-start: 1.25rem; }
+.jp-stop { position: relative; display: grid; gap: 0.5rem; padding-block: 1.25rem; padding-inline-start: 2rem; }
+.jp-num { font-family: var(--bitwright-font-display); font-weight: 700; color: var(--bitwright-display); }
+.jp-from, .jp-to { background-color: #ffffff; }
+.jp-quote { border-inline-start: 4px solid var(--bitwright-accent); padding-inline-start: 1rem; }
+.jp-risk { font-weight: 600; }
+.jp-contact { background-color: #111827; color: #ffffff; padding-block: 3rem; padding-inline: 2rem; display: grid; gap: 1rem; }
+.jp-contact h2 { color: #ffffff; }
+@media (min-width: 800px) { .jp-path { grid-template-columns: repeat(5, 1fr); border-inline-start: 0; margin-inline-start: 0; border-block-start: 4px solid var(--bitwright-accent); } .jp-stop { padding-inline-start: 0.75rem; padding-inline-end: 0.75rem; } }
